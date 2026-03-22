@@ -1,0 +1,6 @@
+Customer_ID,Age,Gender,Email,Location,Subscription_ID,Plan_Type,Average_Watch_Time,Login_Per_Week,Device_Used,Last_Login,Churn
+1,25,Male,strawh425@gmail.com,USA,12345,Basic,120,5,Laptop,2023-10-01,1
+2,30,Female,test@example.com,UK,12346,Premium,150,7,Tablet,2023-09-15,0
+3,35,Male,shibasiskhamari2004@gmail.com,Canada,12347,Basic,100,3,Laptop,2023-08-20,1
+4,28,Female,sample@sample.com,Australia,12348,Premium,180,10,Smartphone,2023-11-05,0
+5,40,Male,subhasish32sa@gmail.com,India,12349,Basic,90,2,Desktop,2023-07-10,1
